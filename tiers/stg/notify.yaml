@@ -23,10 +23,10 @@ spec:
     tier: stg
     app: example
 ---
-# Auth: the promo GitHub App. Secret promo-dispatch (githubAppID,
-# githubAppInstallationID, githubAppPrivateKey), created by promo-fleet's task up
-# from ~/.config/promo/app.env and app.pem; Flux mints a short-lived token per
-# event. Never in Git.
+# Auth: GitHub App promo-dispatch-stg (stg's own; Contents: write only). Secret
+# promo-dispatch (githubAppID, githubAppInstallationID, githubAppPrivateKey),
+# created by promo-fleet's task up from ~/.config/promo/dispatch-stg.env and .pem;
+# Flux mints a short-lived token per event. Never in Git.
 apiVersion: notification.toolkit.fluxcd.io/v1
 kind: Provider
 metadata:
