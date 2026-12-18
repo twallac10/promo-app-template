@@ -23,8 +23,10 @@ spec:
     tier: dev
     app: example
 ---
-# Token: Secret promo-dispatch (key token), created by promo-fleet's task up
-# from ~/.config/promo/dispatch-dev.token. Never in Git.
+# Auth: the promo GitHub App. Secret promo-dispatch (githubAppID,
+# githubAppInstallationID, githubAppPrivateKey), created by promo-fleet's task up
+# from ~/.config/promo/app.env and app.pem; Flux mints a short-lived token per
+# event. Never in Git.
 apiVersion: notification.toolkit.fluxcd.io/v1
 kind: Provider
 metadata:
